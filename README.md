@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E56CF&center=true&vCenter=true&random=false&width=600&lines=Building+products+serving+97%2C000%2B+MAU;3%2B+years+in+Web3+%26+Blockchain;Open+Source+Maintainer;AI-Powered+Application+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E56CF&center=true&vCenter=true&random=false&width=600&lines=Building+products+serving+97%2C000%2B+MAU;4%2B+years+in+Blockchain;Open+Source+Maintainer;AI-Powered+Application+Developer" alt="Typing SVG" />
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ## 🚀 About Me
 
-I'm a **Founding Engineer** with **4 years of experience** building scalable platforms from zero to production. Currently serving as **Lead Software Engineer at Polkassembly**, where I've helped scale the platform to serve **97,000+ monthly active users** across the Polkadot ecosystem.
+I'm a **Founding Engineer** with **4+ years of experience** building scalable platforms from zero to production. Currently serving as **Lead Software Engineer at Polkassembly**, where I've helped scale the platform to serve **97,000+ monthly active users** across the Polkadot ecosystem.
 
 ```typescript
 const mridul = {
@@ -89,8 +89,8 @@ const mridul = {
     <td width="50%" valign="top">
       <h3 align="center">🤖 Blockpedia</h3>
       <p align="center">
-        <a href="https://blockpedia.app" target="_blank">
-          <img src="https://img.shields.io/badge/Live-blockpedia.app-6E56CF?style=for-the-badge" />
+        <a href="https://blockpedia.ai" target="_blank">
+          <img src="https://img.shields.io/badge/Live-blockpedia.ai-6E56CF?style=for-the-badge" />
         </a>
       </p>
       <p>

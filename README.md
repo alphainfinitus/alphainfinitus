@@ -25,9 +25,9 @@ I'm a **Founding Engineer** with **4+ years of experience** building scalable pl
 
 ```typescript
 const mridul = {
-  location: "India 🇮🇳 → Open to relocate (EU/Remote)",
-  currentRole: "Lead Software Engineer @ Polkassembly",
-  passions: ["Web3 Governance", "Developer Experience", "AI Integration"],
+  location: "Portland, Oregon, USA",
+  currentRole: "Senior Software Engineer @ Civilgrid",
+  passions: ["AI Memory", "Developer Experience", "Multi-Agentic Systems"],
   currentlyBuilding: "Blockpedia - AI-powered block explorer",
   openSource: "@syntropy-labs/react-web-speech",
 };

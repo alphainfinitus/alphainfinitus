@@ -1,0 +1,22 @@
+name: Technical writing
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: https://mridul.dev/rss.xml
+          max_post_count: 3
+          template: "- [$title]($url) · $date$newline"
+          date_format: mmm yyyy
+          commit_message: "chore: refresh technical writing"

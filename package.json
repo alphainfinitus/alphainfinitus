@@ -1,0 +1,8 @@
+{
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build:header": "node scripts/build-header.mjs",
+		"test": "node --test"
+	}
+}

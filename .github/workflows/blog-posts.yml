@@ -1,0 +1,25 @@
+name: Technical writing
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8 (v1)
+        with:
+          feed_list: https://mridul.dev/rss.xml
+          max_post_count: 3
+          # Without this the first item is glued to the START comment and
+          # GitHub renders it as raw text instead of a link.
+          tag_post_pre_newline: true
+          template: "- [$title]($url) · $date$newline"
+          date_format: mmm yyyy
+          commit_message: "chore: refresh technical writing"

@@ -102,7 +102,7 @@ ${stars(W, H, 99, mobile ? 8 : 16, 1.3, 2, 'near')}
 <g transform="rotate(-8 ${ox} ${oy})"><circle class="moon" r="4.5" fill="${t.moon}"/></g>
 <g>
 <circle class="pulse" cx="${L.tx + 6}" cy="${L.label - 5}" r="5" fill="${t.dot}"/>
-<text x="${L.tx + 20}" y="${L.label}" font-size="${mobile ? 15 : 15}" letter-spacing="3" fill="${t.label}">TRANSMISSION · PORTLAND, OR</text>
+<text x="${L.tx + 20}" y="${L.label}" font-size="15" letter-spacing="3" fill="${t.label}">TRANSMISSION · PORTLAND, OR</text>
 <text x="${L.tx}" y="${L.name}" font-size="${L.nameSize}" font-weight="700" fill="${t.name}">Mridul Kumar</text>
 <text x="${L.tx}" y="${L.t1}" font-size="${L.tagSize}" fill="${t.tag}">senior full-stack engineer</text>
 <text x="${L.tx}" y="${L.t2}" font-size="${L.tagSize}" fill="${t.tag}">agentic systems <tspan fill="${t.label}">·</tspan> ex-founding engineer</text>

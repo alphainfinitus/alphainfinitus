@@ -1,13 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { header } from './build-header.mjs'
-
-const VARIANTS = [
-	{ theme: 'dark', mobile: false },
-	{ theme: 'light', mobile: false },
-	{ theme: 'dark', mobile: true },
-	{ theme: 'light', mobile: true },
-]
+import fs from 'node:fs'
+import { header, VARIANTS } from './build-header.mjs'
 
 for (const v of VARIANTS) {
 	const name = `${v.theme}${v.mobile ? ' mobile' : ''}`
@@ -50,5 +44,10 @@ for (const v of VARIANTS) {
 
 	test(`${name}: deterministic`, () => {
 		assert.equal(header(v), svg)
+	})
+
+	// The README shows the committed files, so they must match the generator.
+	test(`${name}: committed assets/${v.file} is up to date (run npm run build:header)`, () => {
+		assert.equal(fs.readFileSync(new URL(`../assets/${v.file}`, import.meta.url), 'utf8'), svg)
 	})
 }

@@ -30,8 +30,9 @@ I'm a senior full-stack engineer at [CivilGrid](https://civilgrid.com), working 
 
 <!-- BLOG-POST-LIST:START -->
 - [Introducing /external-advisor: A Second Opinion from GPT, Gemini and Grok Inside Claude Code](https://mridul.dev/blog/external-advisor-second-opinion-inside-claude-code) · Sep 2026
-- [Modern Package Development: How I Built & Shipped a DX-First Library](https://mridul.dev/blog/modern-package-development-how-i-built-shipped-a-dx-first-library) · Feb 2026
+- [Modern Package Development: How I Built &amp; Shipped a DX-First Library](https://mridul.dev/blog/modern-package-development-how-i-built-shipped-a-dx-first-library) · Feb 2026
 - [A Guide to AI Memory Implementation](https://mridul.dev/blog/a-guide-to-ai-memory-implementation) · Aug 2025
+
 <!-- BLOG-POST-LIST:END -->
 
 [All articles on mridul.dev →](https://mridul.dev/blogs)

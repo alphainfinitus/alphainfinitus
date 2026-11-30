@@ -17,6 +17,9 @@ jobs:
         with:
           feed_list: https://mridul.dev/rss.xml
           max_post_count: 3
+          # Without this the first item is glued to the START comment and
+          # GitHub renders it as raw text instead of a link.
+          tag_post_pre_newline: true
           template: "- [$title]($url) · $date$newline"
           date_format: mmm yyyy
           commit_message: "chore: refresh technical writing"

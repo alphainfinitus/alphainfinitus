@@ -17,10 +17,11 @@
   <a href="https://mridul.dev/Mridul%20Kumar%20-%20Full-Stack%20Engineer%20-%20Resume.pdf">resume</a>
 </samp></p>
 
-I'm a senior full-stack engineer at [CivilGrid](https://civilgrid.com), working remotely from Portland, Oregon. I build geospatial features end to end and the team's AI tooling, including an agent that turns Linear issues into tested draft PRs in about 10–14 minutes per ticket. Before that I was the founding engineer at [Polkassembly](https://polkassembly.io), where I grew an open-source governance platform to 97K monthly users.
+I'm a senior full-stack engineer at [CivilGrid](https://civilgrid.com), working remotely from Portland, Oregon, building geospatial features end to end and the team's AI tooling. Before that I was the founding engineer at [Polkassembly](https://polkassembly.io), where I grew an open-source governance platform to 97K monthly users.
 
 ## Selected work
 
+- **[CivilGrid agentic issue resolution](https://civilgrid.com)** — an autonomous agent that turns Linear issues into tested draft PRs with screenshots in 10–14 minutes; plus the team's agentic dev environment, now built on by 20 engineers.
 - **[Polkassembly](https://github.com/polkassembly/polkassembly-v2)** — built from scratch to 97K MAU, 82% market share and 92M+ API requests a month; grew the team from just me to 12.
 - **[/external-advisor](https://github.com/alphainfinitus/claude-code-external-advisor)** — a Claude Code plugin for second opinions from GPT, Gemini and Grok, adopted as the cross-model review step in CivilGrid's engineering monorepo. · [post](https://mridul.dev/blog/external-advisor-second-opinion-inside-claude-code)
 - **[react-web-speech](https://github.com/SyntropyLabs/react-web-speech)** — ~5KB, zero-dependency React hooks for speech-to-text. · [npm](https://www.npmjs.com/package/@syntropy-labs/react-web-speech)
